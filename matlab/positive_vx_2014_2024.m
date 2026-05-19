@@ -1,7 +1,7 @@
 clear;  clc;
 
 %% 输出根目录
-outRoot = 'D:/project/SunwordFlow/vx_positive_events/';
+outRoot = 'D:/ReserchNote/matlab/vx_positive_events/';
 
 %% 年循环
 for y = 2014:2020
